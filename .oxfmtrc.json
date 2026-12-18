@@ -1,0 +1,16 @@
+{
+	"$schema": "./node_modules/oxfmt/configuration_schema.json",
+	"printWidth": 100,
+	"tabWidth": 4,
+	"useTabs": true,
+	"semi": true,
+	"singleQuote": true,
+	"trailingComma": "all",
+	"vueIndentScriptAndStyle": false,
+	"ignorePatterns": [
+    	".nuxt/**",
+    	".output/**",
+    	"dist/**",
+    	"node_modules/**"
+  	]
+}
