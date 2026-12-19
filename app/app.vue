@@ -1,3 +1,17 @@
+<script setup lang="ts">
+const router = useRouter();
+
+const route = useRoute();
+
+const currentTab = ref<'home' | 'extensions' | 'themes'>(route.name);
+
+watch(currentTab, (tab) => {
+	router.push({
+		name: tab,
+	});
+});
+</script>
+
 <template>
 	<div>
 		<VApp class="app">
@@ -32,10 +46,10 @@
 			</VAppBar>
 			<VMain>
 				<div style="padding-left: 8px">
-					<VTabs>
-						<VTab>Discover</VTab>
-						<VTab>Extensions</VTab>
-						<VTab>Themes</VTab>
+					<VTabs v-model="currentTab">
+						<VTab value="home">Discover</VTab>
+						<VTab value="extensions">Extensions</VTab>
+						<VTab value="themes">Themes</VTab>
 					</VTabs>
 				</div>
 				<NuxtPage />

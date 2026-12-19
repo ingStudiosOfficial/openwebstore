@@ -13,7 +13,7 @@ const props = defineProps<{
 			<FeaturedExtensionCard
 				title="Calculite"
 				image-url="https://lh3.googleusercontent.com/_JfM5-slSvTml4QEoOQSgRNRWbI-oKZzSr_-kNtZjflouvFsDUz56Arjb-stGNRJ5bi8gyPweB-6hg71UV4DfO80NQ=s275-w275-h175"
-				description="Calc"
+				description="A really long description for the extension that should get truncated about now"
 			/>
 		</div>
 	</section>

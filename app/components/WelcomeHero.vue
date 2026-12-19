@@ -66,7 +66,7 @@ const featuredExtensions = ref<FeaturedExtension[]>([
 }
 
 .sheet {
-	padding: 32px;
+	padding: 64px;
 	display: flex;
 	flex-direction: column;
 	gap: 8px;
