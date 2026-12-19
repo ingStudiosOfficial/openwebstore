@@ -42,7 +42,7 @@ const featuredExtensions = ref<FeaturedExtension[]>([
 	<div class="welcome-wrapper">
 		<VSheet class="sheet">
 			<h2 class="hero-text">Welcome to the Open Web Store</h2>
-			<span class="desc">Browse a collection of open-source extensions for your browser</span>
+			<p class="desc">Browse a collection of open-source extensions for your browser</p>
 			<div class="hero-extensions">
 				<VBtn
 					v-for="extension in featuredExtensions"
@@ -87,6 +87,7 @@ const featuredExtensions = ref<FeaturedExtension[]>([
 	}
 
 	.desc {
+		margin: 0;
 		font-size: 1rem;
 		font-weight: 400;
 		text-align: center;

@@ -3,7 +3,9 @@ const router = useRouter();
 
 const route = useRoute();
 
-const currentTab = ref<'home' | 'extensions' | 'themes'>(route.name);
+const currentTab = ref<'home' | 'extensions' | 'themes'>(
+	route.name as 'home' | 'extensions' | 'themes',
+);
 
 watch(currentTab, (tab) => {
 	router.push({
@@ -69,6 +71,7 @@ watch(currentTab, (tab) => {
 	align-items: center;
 	justify-content: center;
 	padding: 8px;
+	box-sizing: border-box;
 	gap: 8px;
 	font-size: 1.4rem;
 	width: fit-content;

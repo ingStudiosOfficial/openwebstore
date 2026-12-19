@@ -5,6 +5,8 @@ import CategoryItem from '~/components/categories/CategoryItem.vue';
 definePageMeta({
 	name: 'extensions',
 });
+
+const route = useRoute();
 </script>
 
 <template>
@@ -44,6 +46,7 @@ definePageMeta({
 				<CategoryItem title="Functionality & UI" url="browser/functionality" />
 				<CategoryItem title="Privacy & Security" url="browser/privacy" />
 			</VNavigationDrawer>
+			<ExtensionsHome v-if="route.path === '/category/extensions'" class="flex-grow-1" />
 		</VLayout>
 	</div>
 </template>
@@ -51,6 +54,7 @@ definePageMeta({
 <style lang="css" scoped>
 .drawer {
 	margin-left: 26px;
+	margin-right: 48px;
 	width: 230px;
 }
 
