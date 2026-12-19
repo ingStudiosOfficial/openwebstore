@@ -14,5 +14,20 @@ export default defineNuxtConfig({
         configFile: 'assets/styles/settings.scss'
       }
     }
-  }
-})
+  },
+  site: {
+    name: 'Open Web Store',
+  },
+  app: {
+    head: {
+      link: [
+        {
+          rel: 'icon',
+          type: 'image/webp',
+          href: '/logo.webp',
+        },
+      ],
+    },
+  },
+  css: ['~/assets/styles/main.css']
+});
