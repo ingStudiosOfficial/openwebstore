@@ -9,6 +9,13 @@ const props = defineProps<{
 	<section class="category-wrapper">
 		<h2 class="category-title">{{ props.title }}</h2>
 		<p v-if="props.description" class="category-desc">{{ props.description }}</p>
+		<div class="items">
+			<FeaturedExtensionCard
+				title="Calculite"
+				image-url="https://lh3.googleusercontent.com/_JfM5-slSvTml4QEoOQSgRNRWbI-oKZzSr_-kNtZjflouvFsDUz56Arjb-stGNRJ5bi8gyPweB-6hg71UV4DfO80NQ=s275-w275-h175"
+				description="Calc"
+			/>
+		</div>
 	</section>
 </template>
 
@@ -28,5 +35,12 @@ const props = defineProps<{
 	font-size: 1rem;
 	font-weight: 400;
 	margin: 0;
+}
+
+.items {
+	display: grid;
+	grid-template-columns: repeat(5, minmax(0, 1fr));
+	column-gap: 24px;
+	margin-top: 24px;
 }
 </style>

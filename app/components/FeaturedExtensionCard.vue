@@ -1,8 +1,39 @@
+<script setup lang="ts">
+const props = defineProps<{
+	title: string;
+	description: string;
+	imageUrl: string;
+}>();
+</script>
+
 <template>
-	<VCard>
-		<VImg
-			src="https://lh3.googleusercontent.com/_JfM5-slSvTml4QEoOQSgRNRWbI-oKZzSr_-kNtZjflouvFsDUz56Arjb-stGNRJ5bi8gyPweB-6hg71UV4DfO80NQ=s275-w275-h175"
-		/>
-		<p>Calculite</p>
+	<VCard class="featured-card" variant="tonal" color="secondary" @click="() => {}">
+		<VImg class="ext-img" :src="props.imageUrl" />
+		<p class="title">{{ props.title }}</p>
 	</VCard>
 </template>
+
+<style lang="css" scoped>
+.featured-card {
+	max-width: 252px;
+	box-sizing: border-box;
+	padding: 16px;
+	border-radius: 20px;
+
+	.ext-img {
+		border-radius: 12px;
+	}
+
+	.title {
+		-webkit-box-orient: vertical;
+		display: -webkit-box;
+		-webkit-line-clamp: 1;
+		overflow: hidden;
+		line-clamp: 1;
+		font-size: 1rem;
+		font-weight: 500;
+		margin: 12px 0 0;
+		color: rgb(var(--v-theme-on-surface));
+	}
+}
+</style>
