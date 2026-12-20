@@ -29,5 +29,18 @@ export default defineNuxtConfig({
       ],
     },
   },
-  css: ['~/assets/styles/main.css']
+  css: ['~/assets/styles/main.css'],
+  i18n: {
+    defaultLocale: 'en',
+    strategy: 'prefix_except_default',
+    locales: [
+      {
+        code: 'en',
+        language: 'en-US',
+        name: 'English',
+        file: 'en.json'
+      }
+    ],
+    langDir: 'locales'
+  },
 });

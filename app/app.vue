@@ -1,16 +1,24 @@
 <script setup lang="ts">
-const router = useRouter();
-
 const route = useRoute();
 
+const getRouteBaseName = useRouteBaseName();
+
+const { t } = useI18n();
+
+const localePath = useLocalePath();
+
 const currentTab = ref<'home' | 'extensions' | 'themes'>(
-	route.name as 'home' | 'extensions' | 'themes',
+	getRouteBaseName(route) as 'home' | 'extensions' | 'themes',
 );
 
-watch(currentTab, (tab) => {
-	router.push({
-		name: tab,
-	});
+watch(currentTab, async (tab) => {
+	if (tab == getRouteBaseName(route)) return;
+
+	await navigateTo(
+		localePath({
+			name: tab,
+		}),
+	);
 });
 </script>
 
@@ -19,10 +27,17 @@ watch(currentTab, (tab) => {
 		<VApp class="app">
 			<VAppBar>
 				<template #prepend>
-					<RouterLink to="/" class="home-link">
+					<RouterLink
+						:to="
+							localePath({
+								name: 'home',
+							})
+						"
+						class="home-link"
+					>
 						<div class="logo-text">
 							<NuxtImg class="logo" src="/logo.svg" />
-							<span>open web store</span>
+							<span>{{ t('appbar.title') }}</span>
 						</div>
 					</RouterLink>
 				</template>
@@ -49,9 +64,9 @@ watch(currentTab, (tab) => {
 			<VMain>
 				<div style="padding-left: 8px">
 					<VTabs v-model="currentTab">
-						<VTab value="home">Discover</VTab>
-						<VTab value="extensions">Extensions</VTab>
-						<VTab value="themes">Themes</VTab>
+						<VTab value="home">{{ t('tabs.discover') }}</VTab>
+						<VTab value="extensions">{{ t('tabs.extensions') }}</VTab>
+						<VTab value="themes">{{ t('tabs.themes') }}</VTab>
 					</VTabs>
 				</div>
 				<NuxtPage />

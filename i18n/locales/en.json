@@ -1,0 +1,18 @@
+{
+	"tabs": {
+		"discover": "Discover",
+		"extensions": "Extensions",
+		"themes": "Themes"
+	},
+	"appbar": {
+		"title": "open web store"
+	},
+	"categories": {
+		"featured": {
+			"title": "Featured"
+		},
+		"ads": {
+			"title": "Block all those ads"
+		}
+	}
+}
