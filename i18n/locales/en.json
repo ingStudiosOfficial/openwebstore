@@ -5,14 +5,88 @@
 		"themes": "Themes"
 	},
 	"appbar": {
-		"title": "open web store"
+		"title": "open web store",
+		"searchbar": "Search extensions and themes"
 	},
 	"categories": {
 		"featured": {
 			"title": "Featured"
 		},
 		"ads": {
-			"title": "Block all those ads"
+			"title": "Block all those ads",
+			"description": "Remove those destracting pop-ups to help you focus better"
+		},
+		"writing": {
+			"title": "Writing tools",
+			"description": "Open-source writing tools to boost your productivity"
+		},
+		"developer_tools": {
+			"title": "Developer Tools",
+			"description": "Supercharge your web development with these helpful extensions"
+		},
+		"fun_games": {
+			"title": "It's all fun and games",
+			"description": "Never get bored with these extensions designed to keep you playing"
+		},
+		"up_to_date": {
+			"title": "Stay up-to-date",
+			"description": "These extensions keep you well-informed on the latest news"
+		},
+		"ingstudios": {
+			"title": "Built by (ing) Studios",
+			"description": "Support these extensions built by the developer of the Open Web Store"
 		}
+	},
+	"welcome_hero": {
+		"title": "Welcome to the Open Web Store",
+		"description": "Browse a collection of open-source extensions for your browser"
+	},
+	"pages": {
+		"home": {
+			"title": ""
+		},
+		"extensions": {
+			"title": "Extensions"
+		},
+		"themes": {
+			"title": "Themes"
+		}
+	},
+	"nuxtSiteConfig": {
+		"name": "Open Web Store"
+	},
+	"extensions_categories": {
+		"headers": {
+			"productivity": "Productivity",
+			"lifestyle": "Lifestyle",
+			"browser_utilities": "Browser utilities"
+		},
+		"items": {
+			"communication": "Communication",
+			"developer_tools": "Developer Tools",
+			"education": "Education",
+			"tools": "Tools",
+			"workflow_planning": "Workflow & Planning",
+			"art_design": "Art & Design",
+			"entertainment": "Entertainment",
+			"games": "Games",
+			"household": "Household",
+			"just_for_fun": "Just for Fun",
+			"news_weather": "News & Weather",
+			"shopping": "Shopping",
+			"social_networking": "Social Networking",
+			"travel": "Travel",
+			"well_being": "Well-being",
+			"accessibility": "Accessibility",
+			"functionality_ui": "Functionality & UI",
+			"privacy_security": "Privacy & Security"
+		}
+	},
+	"favorites": {
+		"title": "Favorites of 2026",
+		"description": "Discover the community's favourite open-source extensions"
+	},
+	"buttons": {
+		"see_collection": "See collection"
 	}
 }

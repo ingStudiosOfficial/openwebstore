@@ -39,7 +39,13 @@ export default defineNuxtConfig({
         language: 'en-US',
         name: 'English',
         file: 'en.json'
-      }
+      },
+      {
+        code: 'zh',
+        language: 'zh-CN',
+        name: '简体中文',
+        file: 'zh-CN.json'
+      },
     ],
     langDir: 'locales'
   },

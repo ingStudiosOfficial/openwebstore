@@ -2,20 +2,20 @@
 definePageMeta({
 	name: 'home',
 });
+
+const { t } = useI18n();
+
+useSeoMeta({
+	title: t('pages.home.title'),
+});
 </script>
 
 <template>
 	<main>
 		<WelcomeHero />
-		<CategorySection title="Featured" />
-		<CategorySection
-			title="Block all those ads"
-			description="Remove those destracting pop-ups to help you focus better"
-		/>
-		<CategorySection
-			title="Writing tools"
-			description="Open-source writing tools to boost your productivity"
-		/>
+		<CategorySection name="featured" :has-description="false" />
+		<CategorySection name="ads" :has-description="true" />
+		<CategorySection name="writing" :has-description="true" />
 	</main>
 </template>
 

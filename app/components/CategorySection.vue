@@ -1,14 +1,18 @@
 <script setup lang="ts">
 const props = defineProps<{
-	title: string;
-	description?: string;
+	name: string;
+	hasDescription: boolean;
 }>();
+
+const { t } = useI18n();
 </script>
 
 <template>
 	<section class="category-wrapper">
-		<h2 class="category-title">{{ props.title }}</h2>
-		<p v-if="props.description" class="category-desc">{{ props.description }}</p>
+		<h2 class="category-title">{{ t(`categories.${props.name}.title`) }}</h2>
+		<p v-if="props.hasDescription" class="category-desc">
+			{{ t(`categories.${props.name}.description`) }}
+		</p>
 		<div class="items">
 			<FeaturedExtensionCard
 				title="Calculite"

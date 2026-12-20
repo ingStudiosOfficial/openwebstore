@@ -1,28 +1,17 @@
+<script setup lang="ts">
+const { t } = useI18n();
+</script>
+
 <template>
 	<main>
-		<h1 class="extensions-header">Extensions</h1>
+		<h1 class="extensions-header">{{ t('tabs.extensions') }}</h1>
 		<div class="extension-collection">
 			<FavoritesCard />
-			<CategorySection
-				title="Developer tools"
-				description="Supercharge your web development with these helpful extensions"
-			/>
-			<CategorySection
-				title="It's all fun and games"
-				description="Never get bored with these extensions designed to keep you playing"
-			/>
-			<CategorySection
-				title="Block all those ads"
-				description="Remove those destracting pop-ups to help you focus better"
-			/>
-			<CategorySection
-				title="Stay up-to-date"
-				description="These extensions keep you well-informed on the latest news"
-			/>
-			<CategorySection
-				title="Built by (ing) Studios"
-				description="Support these extensions built by the developer of the Open Web Store"
-			/>
+			<CategorySection name="developer_tools" :has-description="true" />
+			<CategorySection name="fun_games" :has-description="true" />
+			<CategorySection name="ads" :has-description="true" />
+			<CategorySection name="up_to_date" :has-description="true" />
+			<CategorySection name="ingstudios" :has-description="true" />
 		</div>
 	</main>
 </template>

@@ -1,9 +1,13 @@
+<script setup lang="ts">
+const { t } = useI18n();
+</script>
+
 <template>
 	<div class="favorites-wrapper">
 		<VSheet class="sheet">
-			<h2 class="fav-text">Favorites of 2026</h2>
-			<p class="desc">Discover the community's favourite open-source extensions</p>
-			<VBtn variant="outlined" size="large">See collection</VBtn>
+			<h2 class="fav-text">{{ t('favorites.title') }}</h2>
+			<p class="desc">{{ t('favorites.description') }}</p>
+			<VBtn variant="outlined" size="large">{{ t('buttons.see_collection') }}</VBtn>
 		</VSheet>
 	</div>
 </template>

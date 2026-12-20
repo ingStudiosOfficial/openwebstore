@@ -7,6 +7,14 @@ definePageMeta({
 });
 
 const route = useRoute();
+
+const localePath = useLocalePath();
+
+const { defaultLocale } = useI18n();
+
+function getBasePath(path: string) {
+	return localePath(path, defaultLocale);
+}
 </script>
 
 <template>
@@ -20,33 +28,36 @@ const route = useRoute();
 				color="transparent"
 				floating
 			>
-				<CategoryHeader title="Productivity" />
-				<CategoryItem title="Communication" url="/productivity/communication" />
-				<CategoryItem title="Developer Tools" url="/productivity/developer" />
-				<CategoryItem title="Education" url="/productivity/education" />
-				<CategoryItem title="Tools" url="/productivity/tools" />
-				<CategoryItem title="Workflow & Planning" url="/productivity/workflow" />
+				<CategoryHeader title="productivity" />
+				<CategoryItem title="communication" url="/productivity/communication" />
+				<CategoryItem title="developer_tools" url="/productivity/developer" />
+				<CategoryItem title="education" url="/productivity/education" />
+				<CategoryItem title="tools" url="/productivity/tools" />
+				<CategoryItem title="workflow_planning" url="/productivity/workflow" />
 				<VDivider class="divider" />
 
-				<CategoryHeader title="Lifestyle" />
-				<CategoryItem title="Art & Design" url="lifestyle/art" />
-				<CategoryItem title="Entertainment" url="lifestyle/entertainment" />
-				<CategoryItem title="Games" url="lifestyle/games" />
-				<CategoryItem title="Household" url="lifestyle/household" />
-				<CategoryItem title="Just for Fun" url="lifestyle/fun" />
-				<CategoryItem title="News & Weather" url="lifestyle/news" />
-				<CategoryItem title="Shopping" url="lifestyle/shopping" />
-				<CategoryItem title="Social Networking" url="lifestyle/social" />
-				<CategoryItem title="Travel" url="lifestyle/travel" />
-				<CategoryItem title="Well-being" url="lifestyle/well_being" />
+				<CategoryHeader title="lifestyle" />
+				<CategoryItem title="art_design" url="lifestyle/art" />
+				<CategoryItem title="entertainment" url="lifestyle/entertainment" />
+				<CategoryItem title="games" url="lifestyle/games" />
+				<CategoryItem title="household" url="lifestyle/household" />
+				<CategoryItem title="just_for_fun" url="lifestyle/fun" />
+				<CategoryItem title="news_weather" url="lifestyle/news" />
+				<CategoryItem title="shopping" url="lifestyle/shopping" />
+				<CategoryItem title="social_networking" url="lifestyle/social" />
+				<CategoryItem title="travel" url="lifestyle/travel" />
+				<CategoryItem title="well_being" url="lifestyle/well_being" />
 				<VDivider class="divider" />
 
-				<CategoryHeader title="Browser utilities" />
-				<CategoryItem title="Accessibility" url="browser/accessibility" />
-				<CategoryItem title="Functionality & UI" url="browser/functionality" />
-				<CategoryItem title="Privacy & Security" url="browser/privacy" />
+				<CategoryHeader title="browser_utilities" />
+				<CategoryItem title="accessibility" url="browser/accessibility" />
+				<CategoryItem title="functionality_ui" url="browser/functionality" />
+				<CategoryItem title="privacy_security" url="browser/privacy" />
 			</VNavigationDrawer>
-			<ExtensionsHome v-if="route.path === '/category/extensions'" class="flex-grow-1" />
+			<ExtensionsHome
+				v-if="getBasePath(route.path) === '/category/extensions'"
+				class="flex-grow-1"
+			/>
 		</VLayout>
 	</div>
 </template>

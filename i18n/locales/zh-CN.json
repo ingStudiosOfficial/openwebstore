@@ -1,0 +1,92 @@
+{
+	"tabs": {
+		"discover": "发现",
+		"extensions": "扩展程序",
+		"themes": "主题"
+	},
+	"appbar": {
+		"title": "开源应用商店",
+		"searchbar": "搜索扩展程序和主题"
+	},
+	"categories": {
+		"featured": {
+			"title": "精选"
+		},
+		"ads": {
+			"title": "屏蔽广告",
+			"description": "屏蔽了广告让你专心一点"
+		},
+		"writing": {
+			"title": "写作工具",
+			"description": "开源写作工具帮你写好一点"
+		},
+		"developer_tools": {
+			"title": "开发者工具",
+			"description": "让你的网页编程更好"
+		},
+		"fun_games": {
+			"title": "都是好玩的",
+			"description": "这些游戏不让你无聊了"
+		},
+		"up_to_date": {
+			"title": "知道最新的新闻",
+			"description": "这些扩展程序让你知道最新的新闻"
+		},
+		"ingstudios": {
+			"title": "(ing) Studios 做成的",
+			"description": "我们做的扩展程序，支持我们"
+		}
+	},
+	"welcome_hero": {
+		"title": "欢迎使用开源应用商店",
+		"description": "给你的浏览器一些开源应用商店扩展程序"
+	},
+	"pages": {
+		"home": {
+			"title": ""
+		},
+		"extensions": {
+			"title": "扩展程序"
+		},
+		"themes": {
+			"title": "主题"
+		}
+	},
+	"nuxtSiteConfig": {
+		"name": "开源应用商店"
+	},
+	"extensions_categories": {
+		"headers": {
+			"productivity": "效率",
+			"lifestyle": "生活风尚",
+			"browser_utilities": "浏览器工具"
+		},
+		"items": {
+			"communication": "沟通",
+			"developer_tools": "开发者工具",
+			"education": "教育",
+			"tools": "工具",
+			"workflow_planning": "工作流程与规划",
+			"art_design": "艺术与设计",
+			"entertainment": "娱乐",
+			"games": "游戏",
+			"household": "家居",
+			"just_for_fun": "趣味休闲",
+			"news_weather": "新闻与天气",
+			"shopping": "购物",
+			"social_networking": "社交",
+			"travel": "旅游",
+			"well_being": "健康",
+			"accessibility": "无障碍",
+			"functionality_ui": "功能与界面",
+			"privacy_security": "隐私与安全"
+		}
+	},
+	"favorites": {
+		"title": "2026 年精选集锦",
+		"description": "探索大家最喜欢的开源扩展程序"
+	},
+	"buttons": {
+		"see_collection": "查找集合"
+	}
+}

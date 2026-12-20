@@ -2,11 +2,15 @@
 const props = defineProps<{
 	title: string;
 }>();
+
+const { t } = useI18n();
 </script>
 
 <template>
 	<VListItem>
-		<VListItemTitle class="category-header">{{ props.title }}</VListItemTitle>
+		<VListItemTitle class="category-header">{{
+			t(`extensions_categories.headers.${props.title}`)
+		}}</VListItemTitle>
 	</VListItem>
 </template>
 

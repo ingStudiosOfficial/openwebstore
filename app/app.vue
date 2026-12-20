@@ -44,7 +44,7 @@ watch(currentTab, async (tab) => {
 				<VTextField
 					density="compact"
 					variant="solo-filled"
-					label="Search extensions and themes"
+					:label="t('appbar.searchbar')"
 					prepend-inner-icon="mdi-magnify"
 					rounded="pill"
 					flat

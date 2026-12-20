@@ -36,13 +36,15 @@ const featuredExtensions = ref<FeaturedExtension[]>([
 			'https://lh3.googleusercontent.com/Ywdz5mn9q2Mx76DU45LSH-Pv5OGpqk8QAOY3lT1AWScMTZYQtAhqhVjtY5I2JZK530QIycLZooe2a0k3quGqYUaZ=s160',
 	},
 ]);
+
+const { t } = useI18n();
 </script>
 
 <template>
 	<div class="welcome-wrapper">
 		<VSheet class="sheet">
-			<h2 class="hero-text">Welcome to the Open Web Store</h2>
-			<p class="desc">Browse a collection of open-source extensions for your browser</p>
+			<h2 class="hero-text">{{ t('welcome_hero.title') }}</h2>
+			<p class="desc">{{ t('welcome_hero.description') }}</p>
 			<div class="hero-extensions">
 				<VBtn
 					v-for="extension in featuredExtensions"
@@ -53,7 +55,7 @@ const featuredExtensions = ref<FeaturedExtension[]>([
 					<NuxtImg class="extension-img" :src="extension.logoUrl" />
 				</VBtn>
 			</div>
-			<VBtn variant="outlined">See collection</VBtn>
+			<VBtn variant="outlined">{{ t('buttons.see_collection') }}</VBtn>
 		</VSheet>
 	</div>
 </template>

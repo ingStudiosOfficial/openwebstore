@@ -4,16 +4,20 @@ const props = defineProps<{
 	url: string;
 }>();
 
-const router = useRouter();
+const { t } = useI18n();
 
-function goToCategory() {
-	router.push(`/category/extensions/${props.url}`);
+const localePath = useLocalePath();
+
+async function goToCategory() {
+	await navigateTo(localePath(`/category/extensions/${props.url}`));
 }
 </script>
 
 <template>
 	<VListItem rounded="32px" @click="goToCategory()">
-		<VListItemTitle class="category-item">{{ props.title }}</VListItemTitle>
+		<VListItemTitle class="category-item">{{
+			t(`extensions_categories.items.${props.title}`)
+		}}</VListItemTitle>
 	</VListItem>
 </template>
 
