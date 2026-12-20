@@ -58,6 +58,7 @@ function getBasePath(path: string) {
 				v-if="getBasePath(route.path) === '/category/extensions'"
 				class="flex-grow-1"
 			/>
+			<ExtensionCollection v-else class="flex-grow-1" />
 		</VLayout>
 	</div>
 </template>

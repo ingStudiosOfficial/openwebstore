@@ -55,7 +55,7 @@
 	"nuxtSiteConfig": {
 		"name": "Open Web Store"
 	},
-	"extensions_categories": {
+	"extension_catagories": {
 		"headers": {
 			"productivity": "Productivity",
 			"lifestyle": "Lifestyle",

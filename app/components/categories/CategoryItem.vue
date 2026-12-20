@@ -16,7 +16,7 @@ async function goToCategory() {
 <template>
 	<VListItem rounded="32px" @click="goToCategory()">
 		<VListItemTitle class="category-item">{{
-			t(`extensions_categories.items.${props.title}`)
+			t(`extension_catagories.items.${props.title}`)
 		}}</VListItemTitle>
 	</VListItem>
 </template>

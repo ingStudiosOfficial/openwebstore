@@ -55,7 +55,7 @@
 	"nuxtSiteConfig": {
 		"name": "开源应用商店"
 	},
-	"extensions_categories": {
+	"extension_catagories": {
 		"headers": {
 			"productivity": "效率",
 			"lifestyle": "生活风尚",
