@@ -18,7 +18,7 @@ const { t } = useI18n();
 				v-for="(_, i) in Array.from({ length: 5 })"
 				:key="i"
 				title="Calculite"
-				image-url="/images/test-banner.png"
+				image-url="/images/test_banner.png"
 				description="A really long description for the extension that should get truncated about now"
 			/>
 		</div>
