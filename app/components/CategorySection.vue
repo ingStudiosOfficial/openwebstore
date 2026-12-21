@@ -15,8 +15,10 @@ const { t } = useI18n();
 		</p>
 		<div class="items">
 			<FeaturedExtensionCard
+				v-for="(_, i) in Array.from({ length: 5 })"
+				:key="i"
 				title="Calculite"
-				image-url="https://lh3.googleusercontent.com/_JfM5-slSvTml4QEoOQSgRNRWbI-oKZzSr_-kNtZjflouvFsDUz56Arjb-stGNRJ5bi8gyPweB-6hg71UV4DfO80NQ=s275-w275-h175"
+				image-url="/images/test-banner.png"
 				description="A really long description for the extension that should get truncated about now"
 			/>
 		</div>

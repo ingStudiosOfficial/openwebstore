@@ -25,7 +25,7 @@ function getBasePath(path: string) {
 				:key="i"
 				title="Calculite"
 				description="Calculite calculator"
-				image-url="https://lh3.googleusercontent.com/_JfM5-slSvTml4QEoOQSgRNRWbI-oKZzSr_-kNtZjflouvFsDUz56Arjb-stGNRJ5bi8gyPweB-6hg71UV4DfO80NQ=s275-w275-h175"
+				image-url="/images/test_banner.png"
 			/>
 		</div>
 	</main>
