@@ -55,7 +55,7 @@
 	"nuxtSiteConfig": {
 		"name": "Open Web Store"
 	},
-	"extension_catagories": {
+	"extension_categories": {
 		"headers": {
 			"productivity": "Productivity",
 			"lifestyle": "Lifestyle",
@@ -80,6 +80,22 @@
 			"accessibility": "Accessibility",
 			"functionality_ui": "Functionality & UI",
 			"privacy_security": "Privacy & Security"
+		}
+	},
+	"theme_categories": {
+		"items": {
+			"artist_series": "Artist Series",
+			"animals": "Animals",
+			"art_design": "Art & Design",
+			"cars": "Cars",
+			"colors": "Colors",
+			"dark_black": "Dark & Black",
+			"entertainment": "Entertainment",
+			"games_anime": "Games & Anime",
+			"minimalist": "Minimalist",
+			"nature_landscapes": "Nature & Landscapes",
+			"space": "Space",
+			"other": "Other"
 		}
 	},
 	"favorites": {

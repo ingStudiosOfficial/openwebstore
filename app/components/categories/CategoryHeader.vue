@@ -9,7 +9,7 @@ const { t } = useI18n();
 <template>
 	<VListItem>
 		<VListItemTitle class="category-header">{{
-			t(`extension_catagories.headers.${props.title}`)
+			t(`extension_categories.headers.${props.title}`)
 		}}</VListItemTitle>
 	</VListItem>
 </template>

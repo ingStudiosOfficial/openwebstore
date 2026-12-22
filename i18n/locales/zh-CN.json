@@ -55,7 +55,7 @@
 	"nuxtSiteConfig": {
 		"name": "开源应用商店"
 	},
-	"extension_catagories": {
+	"extension_categories": {
 		"headers": {
 			"productivity": "效率",
 			"lifestyle": "生活风尚",
@@ -80,6 +80,22 @@
 			"accessibility": "无障碍",
 			"functionality_ui": "功能与界面",
 			"privacy_security": "隐私与安全"
+		}
+	},
+	"theme_categories": {
+		"items": {
+			"artist_series": "Artist Series",
+			"animals": "Animals",
+			"art_design": "Art & Design",
+			"cars": "Cars",
+			"colors": "Colors",
+			"dark_black": "Dark & Black",
+			"entertainment": "Entertainment",
+			"games_anime": "Games & Anime",
+			"minimalist": "Minimalist",
+			"nature_landscapes": "Nature & Landscapes",
+			"space": "Space",
+			"other": "Other"
 		}
 	},
 	"favorites": {

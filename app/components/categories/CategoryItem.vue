@@ -2,6 +2,7 @@
 const props = defineProps<{
 	title: string;
 	url: string;
+	type: 'extension' | 'theme';
 }>();
 
 const { t } = useI18n();
@@ -9,14 +10,14 @@ const { t } = useI18n();
 const localePath = useLocalePath();
 
 async function goToCategory() {
-	await navigateTo(localePath(`/category/extensions/${props.url}`));
+	await navigateTo(localePath(`/category/${props.type}s/${props.url}`));
 }
 </script>
 
 <template>
 	<VListItem rounded="32px" @click="goToCategory()">
 		<VListItemTitle class="category-item">{{
-			t(`extension_catagories.items.${props.title}`)
+			t(`${props.type}_categories.items.${props.title}`)
 		}}</VListItemTitle>
 	</VListItem>
 </template>

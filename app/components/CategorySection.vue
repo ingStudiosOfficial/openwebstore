@@ -20,6 +20,7 @@ const { t } = useI18n();
 				title="Calculite"
 				image-url="/images/test_banner.png"
 				description="A really long description for the extension that should get truncated about now"
+				max-width="252px"
 			/>
 		</div>
 	</section>

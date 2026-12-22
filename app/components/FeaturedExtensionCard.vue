@@ -3,11 +3,20 @@ const props = defineProps<{
 	title: string;
 	description: string;
 	imageUrl: string;
+	maxWidth: string;
 }>();
 </script>
 
 <template>
-	<VCard class="featured-card" variant="tonal" color="secondary" @click="() => {}">
+	<VCard
+		class="featured-card"
+		:style="{
+			maxWidth: props.maxWidth,
+		}"
+		variant="tonal"
+		color="secondary"
+		@click="() => {}"
+	>
 		<VImg class="ext-img" :src="props.imageUrl" />
 		<p class="title">{{ props.title }}</p>
 		<span class="rating">4.8 <Icon name="mdi:star" size="18px" /></span>
@@ -17,7 +26,7 @@ const props = defineProps<{
 
 <style lang="css" scoped>
 .featured-card {
-	max-width: 252px;
+	width: 100%;
 	box-sizing: border-box;
 	padding: 16px;
 	border-radius: 20px;

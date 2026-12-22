@@ -17,7 +17,7 @@ function getBasePath(path: string) {
 <template>
 	<main>
 		<h1 class="extensions-header">
-			{{ t(`extension_catagories.items.${collectionData?.title}`) }}
+			{{ t(`extension_categories.items.${collectionData?.title}`) }}
 		</h1>
 		<div class="extension-collection">
 			<FeaturedExtensionCard
@@ -26,6 +26,7 @@ function getBasePath(path: string) {
 				title="Calculite"
 				description="Calculite calculator"
 				image-url="/images/test_banner.png"
+				max-width="100%"
 			/>
 		</div>
 	</main>
@@ -36,6 +37,7 @@ main {
 	padding-right: 24px;
 	max-width: 1600px;
 	box-sizing: border-box;
+	width: 100%;
 }
 
 .extensions-header {
@@ -49,7 +51,7 @@ main {
 	column-gap: 24px;
 	row-gap: 16px;
 	margin: 24px 0;
-	max-width: 1080px;
-	grid-template-columns: repeat(4, minmax(0, 1fr));
+	grid-template-columns: repeat(5, minmax(0, 1fr));
+	width: 100%;
 }
 </style>
