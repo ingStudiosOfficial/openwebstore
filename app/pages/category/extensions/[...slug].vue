@@ -1,7 +1,4 @@
 <script setup lang="ts">
-import CategoryHeader from '~/components/categories/CategoryHeader.vue';
-import CategoryItem from '~/components/categories/CategoryItem.vue';
-
 definePageMeta({
 	name: 'extensions',
 });
@@ -78,7 +75,7 @@ function getBasePath(path: string) {
 				v-if="getBasePath(route.path) === '/category/extension'"
 				class="flex-grow-1"
 			/>
-			<ExtensionCollection v-else class="flex-grow-1" />
+			<CollectionExtension v-else class="flex-grow-1" />
 		</VLayout>
 	</div>
 </template>

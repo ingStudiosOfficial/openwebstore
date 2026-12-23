@@ -55,7 +55,9 @@ const { t } = useI18n();
 					<NuxtImg class="extension-img" :src="extension.logoUrl" />
 				</VBtn>
 			</div>
-			<VBtn variant="outlined">{{ t('buttons.see_collection') }}</VBtn>
+			<VBtn variant="outlined" to="/collection/get_started">{{
+				t('buttons.see_collection')
+			}}</VBtn>
 		</VSheet>
 	</div>
 </template>

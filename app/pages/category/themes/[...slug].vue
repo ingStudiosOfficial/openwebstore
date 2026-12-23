@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import CategoryItem from '~/components/categories/CategoryItem.vue';
-
 definePageMeta({
 	name: 'themes',
 });
@@ -32,7 +30,7 @@ function getBasePath(path: string) {
 				<CategoryItem title="art_design" url="art" type="theme" />
 				<CategoryItem title="cars" url="cars" type="theme" />
 				<CategoryItem title="colors" url="colors" type="theme" />
-				<CategoryItem title="dark_black" url="artist" type="theme" />
+				<CategoryItem title="dark_black" url="dark" type="theme" />
 				<CategoryItem title="entertainment" url="entertainment" type="theme" />
 				<CategoryItem title="games_anime" url="games" type="theme" />
 				<CategoryItem title="minimalist" url="minimalist" type="theme" />
@@ -44,7 +42,7 @@ function getBasePath(path: string) {
 				v-if="getBasePath(route.path) === '/category/extensions'"
 				class="flex-grow-1"
 			/>
-			<ThemeCollection v-else class="flex-grow-1" />
+			<CollectionTheme v-else class="flex-grow-1" />
 		</VLayout>
 	</div>
 </template>

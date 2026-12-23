@@ -8,14 +8,10 @@ const props = defineProps<{
 const { t } = useI18n();
 
 const localePath = useLocalePath();
-
-async function goToCategory() {
-	await navigateTo(localePath(`/category/${props.type}s/${props.url}`));
-}
 </script>
 
 <template>
-	<VListItem rounded="32px" @click="goToCategory()">
+	<VListItem rounded="32px" :to="localePath(`/category/${props.type}s/${props.url}`)">
 		<VListItemTitle class="category-item">{{
 			t(`${props.type}_categories.items.${props.title}`)
 		}}</VListItemTitle>

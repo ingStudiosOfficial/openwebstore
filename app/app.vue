@@ -10,16 +10,6 @@ const localePath = useLocalePath();
 const currentTab = ref<'home' | 'extensions' | 'themes'>(
 	getRouteBaseName(route) as 'home' | 'extensions' | 'themes',
 );
-
-watch(currentTab, async (tab) => {
-	if (tab == getRouteBaseName(route)) return;
-
-	await navigateTo(
-		localePath({
-			name: tab,
-		}),
-	);
-});
 </script>
 
 <template>
@@ -64,9 +54,33 @@ watch(currentTab, async (tab) => {
 			<VMain>
 				<div style="padding-left: 8px">
 					<VTabs v-model="currentTab">
-						<VTab value="home">{{ t('tabs.discover') }}</VTab>
-						<VTab value="extensions">{{ t('tabs.extensions') }}</VTab>
-						<VTab value="themes">{{ t('tabs.themes') }}</VTab>
+						<VTab
+							value="home"
+							:to="
+								localePath({
+									name: 'home',
+								})
+							"
+							>{{ t('tabs.discover') }}</VTab
+						>
+						<VTab
+							value="extensions"
+							:to="
+								localePath({
+									name: 'extensions',
+								})
+							"
+							>{{ t('tabs.extensions') }}</VTab
+						>
+						<VTab
+							value="themes"
+							:to="
+								localePath({
+									name: 'themes',
+								})
+							"
+							>{{ t('tabs.themes') }}</VTab
+						>
 					</VTabs>
 				</div>
 				<NuxtPage />
