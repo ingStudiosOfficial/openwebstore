@@ -1,23 +1,16 @@
 <script setup lang="ts">
-const { t, defaultLocale } = useI18n();
+const props = defineProps<{
+	title: string;
+	extensions: unknown[];
+}>();
 
-const route = useRoute();
-
-const localePath = useLocalePath();
-
-const { data: collectionData } = await useFetch(
-	`/api/theme-collection?path=${getBasePath(route.path)}`,
-);
-
-function getBasePath(path: string) {
-	return localePath(path, defaultLocale);
-}
+const { t } = useI18n();
 </script>
 
 <template>
 	<main>
 		<h1 class="theme-header">
-			{{ t(`theme_categories.items.${collectionData?.title}`) }}
+			{{ t(`theme_categories.items.${props?.title}`) }}
 		</h1>
 		<div class="theme-collection">
 			<FeaturedExtensionCard

@@ -7,7 +7,23 @@ const route = useRoute();
 
 const localePath = useLocalePath();
 
-const { defaultLocale } = useI18n();
+const { defaultLocale, t } = useI18n();
+
+const { data: collectionData } = await useFetch(
+	`/api/extension-collection?path=${getBasePath(route.path)}`,
+);
+
+const pageTitle = computed(() => {
+	const title = collectionData.value?.title
+		? t(`extension_categories.items.${collectionData.value.title}`)
+		: 'Collection';
+	console.log(title);
+	return title;
+});
+
+useSeoMeta({
+	title: pageTitle,
+});
 
 function getBasePath(path: string) {
 	return localePath(path, defaultLocale);
@@ -75,7 +91,12 @@ function getBasePath(path: string) {
 				v-if="getBasePath(route.path) === '/category/extension'"
 				class="flex-grow-1"
 			/>
-			<CollectionExtension v-else class="flex-grow-1" />
+			<CollectionExtension
+				v-else-if="collectionData"
+				:title="collectionData.title"
+				:extensions="collectionData.extensions"
+				class="flex-grow-1"
+			/>
 		</VLayout>
 	</div>
 </template>

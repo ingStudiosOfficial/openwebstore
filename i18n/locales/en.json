@@ -35,6 +35,10 @@
 		"ingstudios": {
 			"title": "Built by (ing) Studios",
 			"description": "Support these extensions built by the developer of the Open Web Store"
+		},
+		"get_started": {
+			"title": "Extensions starter kit",
+			"description": "New to extensions? Start here."
 		}
 	},
 	"welcome_hero": {

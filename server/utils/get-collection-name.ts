@@ -71,3 +71,26 @@ export function getThemeCollectionName(path: string) {
 			return 'artist_series';
 	}
 }
+
+export function getGenericCollectionName(path: string) {
+	switch (path) {
+		case 'get_started':
+			return 'extensions_starter_kit';
+		case 'featured':
+			return 'featured';
+		case 'ads':
+			return 'ads';
+		case 'writing':
+			return 'writing';
+		case 'developer':
+			return 'developer_tools';
+		case 'games':
+			return 'fun_games';
+		case 'news':
+			return 'up_to_date';
+		case 'ingstudios':
+			return 'ingstudios';
+		default:
+			return 'extensions_starter_kit';
+	}
+}
