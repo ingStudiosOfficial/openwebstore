@@ -39,6 +39,30 @@
 		"get_started": {
 			"title": "Extensions starter kit",
 			"description": "New to extensions? Start here."
+		},
+		"color_themes": {
+			"title": "Open-source color themes you love",
+			"description": "With love from open-source developers ♥"
+		},
+		"dark_themes": {
+			"title": "Dark & black themes",
+			"description": "Darken your browser"
+		},
+		"spring_themes": {
+			"title": "Fresh tabs, fresh outlook",
+			"description": "Awaken your browser with vibrant spring landscapes"
+		},
+		"for_animal_lovers": {
+			"title": "For animal lovers",
+			"description": "Personalize your browser with your favourite furry friends"
+		},
+		"relaxing_themes": {
+			"title": "Tranquil themes",
+			"description": "Escape the everyday with peaceful browser themes"
+		},
+		"2026_favorites": {
+			"title": "Favorites of 2026",
+			"description": "Discover the community's favourite open-source extensions"
 		}
 	},
 	"welcome_hero": {
@@ -101,10 +125,6 @@
 			"space": "Space",
 			"other": "Other"
 		}
-	},
-	"favorites": {
-		"title": "Favorites of 2026",
-		"description": "Discover the community's favourite open-source extensions"
 	},
 	"buttons": {
 		"see_collection": "See collection"

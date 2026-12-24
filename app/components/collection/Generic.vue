@@ -1,9 +1,19 @@
+<script setup lang="ts">
+const props = defineProps<{
+	title: string;
+	description?: string;
+	extensions: unknown[];
+}>();
+
+const { t } = useI18n();
+</script>
+
 <template>
 	<div>
-		<h1 class="header">Extensions starter kit</h1>
-		<p class="description">New to extensions? Start here.</p>
+		<h1 class="header">{{ t(props.title) }}</h1>
+		<p v-if="props.description" class="description">{{ t(props.description) }}</p>
 		<div class="extension-collection">
-			<FeaturedExtensionCard
+			<CardFeaturedExtension
 				v-for="(_, i) in Array.from({ length: 5 })"
 				:key="i"
 				title="Calculite"

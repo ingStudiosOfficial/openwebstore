@@ -5,9 +5,11 @@ const { t } = useI18n();
 <template>
 	<div class="favorites-wrapper">
 		<VSheet class="sheet">
-			<h2 class="fav-text">{{ t('favorites.title') }}</h2>
-			<p class="desc">{{ t('favorites.description') }}</p>
-			<VBtn variant="outlined" size="large">{{ t('buttons.see_collection') }}</VBtn>
+			<h2 class="fav-text">{{ t('categories.2026_favorites.title') }}</h2>
+			<p class="desc">{{ t('categories.2026_favorites.description') }}</p>
+			<VBtn variant="outlined" size="large" to="/collection/2026_favorites">{{
+				t('buttons.see_collection')
+			}}</VBtn>
 		</VSheet>
 	</div>
 </template>

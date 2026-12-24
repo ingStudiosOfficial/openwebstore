@@ -14,7 +14,7 @@ const { t } = useI18n();
 			{{ t(`categories.${props.name}.description`) }}
 		</p>
 		<div class="items">
-			<FeaturedExtensionCard
+			<CardFeaturedExtension
 				v-for="(_, i) in Array.from({ length: 5 })"
 				:key="i"
 				title="Calculite"

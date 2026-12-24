@@ -6,7 +6,7 @@ const { t } = useI18n();
 	<main>
 		<h1 class="extensions-header">{{ t('tabs.extensions') }}</h1>
 		<div class="extension-collection">
-			<FavoritesCard />
+			<CardFavorites />
 			<CategorySection name="developer_tools" :has-description="true" />
 			<CategorySection name="fun_games" :has-description="true" />
 			<CategorySection name="ads" :has-description="true" />

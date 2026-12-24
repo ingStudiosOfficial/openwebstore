@@ -88,7 +88,7 @@ function getBasePath(path: string) {
 				<CategoryItem title="privacy_security" url="browser/privacy" type="extension" />
 			</VNavigationDrawer>
 			<ExtensionsHome
-				v-if="getBasePath(route.path) === '/category/extension'"
+				v-if="getBasePath(route.path) === '/category/extensions'"
 				class="flex-grow-1"
 			/>
 			<CollectionExtension

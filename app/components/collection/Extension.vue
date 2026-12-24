@@ -13,7 +13,7 @@ const { t } = useI18n();
 			{{ t(`extension_categories.items.${props.title}`) }}
 		</h1>
 		<div class="extension-collection">
-			<FeaturedExtensionCard
+			<CardFeaturedExtension
 				v-for="(_, i) in Array.from({ length: 5 })"
 				:key="i"
 				title="Calculite"

@@ -75,7 +75,7 @@ export function getThemeCollectionName(path: string) {
 export function getGenericCollectionName(path: string) {
 	switch (path) {
 		case 'get_started':
-			return 'extensions_starter_kit';
+			return 'get_started';
 		case 'featured':
 			return 'featured';
 		case 'ads':
@@ -90,7 +90,19 @@ export function getGenericCollectionName(path: string) {
 			return 'up_to_date';
 		case 'ingstudios':
 			return 'ingstudios';
+		case 'color_themes':
+			return 'color_themes';
+		case 'dark_themes':
+			return 'dark_themes';
+		case 'spring_themes':
+			return 'spring_themes';
+		case 'for_animal_lovers':
+			return 'for_animal_lovers';
+		case 'relaxing_themes':
+			return 'relaxing_themes';
+		case '2026_favorites':
+			return '2026_favorites';
 		default:
-			return 'extensions_starter_kit';
+			return 'get_started';
 	}
 }

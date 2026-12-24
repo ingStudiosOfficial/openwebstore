@@ -54,10 +54,7 @@ function getBasePath(path: string) {
 				<CategoryItem title="space" url="space" type="theme" />
 				<CategoryItem title="other" url="other" type="theme" />
 			</VNavigationDrawer>
-			<ExtensionsHome
-				v-if="getBasePath(route.path) === '/category/extensions'"
-				class="flex-grow-1"
-			/>
+			<ThemesHome v-if="getBasePath(route.path) === '/category/themes'" class="flex-grow-1" />
 			<CollectionTheme
 				v-else-if="collectionData"
 				:title="collectionData.title"

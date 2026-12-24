@@ -5,7 +5,7 @@ export default defineHandler((event) => {
 	const { path } = getQuery(event);
 	if (typeof path !== 'string') {
 		return {
-			title: 'extensions_starter_kit',
+			title: 'get_started',
 			extensions: [],
 		};
 	}
