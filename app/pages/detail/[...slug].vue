@@ -1,3 +1,6 @@
 <template>
-	<ExtensionDetails />
+	<div>
+		<ExtensionDetailsTop />
+		<ExtensionDetailsBody />
+	</div>
 </template>
