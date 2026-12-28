@@ -19,7 +19,7 @@ const props = defineProps<{
 	>
 		<VImg class="ext-img" :src="props.imageUrl" />
 		<p class="title">{{ props.title }}</p>
-		<span class="rating">4.8 <Icon name="mdi:star" size="18px" /></span>
+		<span class="rating">4.8 <VIcon icon="mdi-star" size="18px" /></span>
 		<p class="description">{{ props.description }}</p>
 	</VCard>
 </template>

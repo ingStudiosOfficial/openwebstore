@@ -14,7 +14,7 @@
 			<VDivider :vertical="true" />
 			<div class="details-info">
 				<div class="ext-rating-wrapper">
-					<span class="ext-rating">5.0 <Icon name="mdi:star" /></span>
+					<span class="ext-rating">5.0 <VIcon icon="mdi-star" size="18px" /></span>
 					<NuxtLink to="/" class="subtext rating-link">1 rating</NuxtLink>
 				</div>
 				<div class="ext-users-wrapper">
