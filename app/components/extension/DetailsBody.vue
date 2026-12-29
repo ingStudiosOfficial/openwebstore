@@ -36,6 +36,43 @@
 	<VDivider />
 	<div class="details">
 		<h2 class="section-header details-text">Details</h2>
+		<div class="details-boxes">
+			<div class="detail-box">
+				<p class="detail-header">Version</p>
+				<p>2.1.2</p>
+			</div>
+			<div class="detail-box">
+				<p class="detail-header">Size</p>
+				<p>134KiB</p>
+			</div>
+			<div class="detail-box">
+				<p class="detail-header">Developer</p>
+				<p>Website</p>
+				<p>Email</p>
+			</div>
+			<div class="detail-box">
+				<p class="detail-header">Updated</p>
+				<p>July 26, 2026</p>
+			</div>
+			<div class="detail-box">
+				<p class="detail-header">Languages</p>
+				<p>English</p>
+			</div>
+		</div>
+	</div>
+	<VDivider />
+	<div class="privacy">
+		<h2 class="section-header privacy-text">Privacy</h2>
+		<p>The developer has disclosed that it will not collect or use your data.</p>
+		<p>This developer declares your data is</p>
+	</div>
+	<VDivider />
+	<div class="support">
+		<h2 class="section-header support-text">Support</h2>
+	</div>
+	<VDivider />
+	<div class="related">
+		<h2 class="section-header related-text">Related</h2>
 	</div>
 </template>
 
@@ -83,12 +120,32 @@
 	width: fit-content;
 }
 
-.details {
+.details,
+.privacy {
 	display: flex;
 	flex-direction: column;
 }
 
 .details-text {
 	margin: 23.24px 0;
+}
+
+.details-boxes {
+	display: grid;
+	grid-template-rows: repeat(2, 1fr);
+	grid-template-columns: repeat(4, 1fr);
+}
+
+.detail-box {
+	p {
+		margin: 0;
+		font-size: 1rem;
+		font-weight: 400;
+	}
+
+	.detail-header {
+		font-size: 1rem;
+		font-weight: 500;
+	}
 }
 </style>
