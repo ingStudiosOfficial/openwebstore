@@ -1,82 +1,93 @@
 <template>
-	<div class="gallery">
-		<VCarousel continuous>
-			<VCarouselItem src="/images/test_screenshot.png" />
-			<VCarouselItem src="/images/test_screenshot.png" />
-			<VCarouselItem src="/images/test_screenshot.png" />
-			<VCarouselItem src="/images/test_screenshot.png" />
-		</VCarousel>
-	</div>
-	<div class="overview">
-		<h2 class="section-header overview-text">Overivew</h2>
-	</div>
-	<div class="description">
-		<p class="description-text">
-			A Lightweight Material You Calculator Calculite, a lightweight Material You themed
-			calculator from the creator of InfiniteCopy. Calculate anything by opening Calculite in
-			the sidebar on any tab. Easily calculate expressions by selecting some text and clicking
-			calculate in the context menu. Type and calculate in the address bar and copy the
-			result.
-		</p>
-	</div>
-	<VDivider />
-	<div class="rating">
-		<h2 class="section-header rating-text">
-			5 out of 5
-			<VIcon
-				v-for="(_, i) in Array.from({ length: 5 })"
-				:key="i"
-				icon="mdi-star"
-				size="30px"
-			/>
-		</h2>
-		<span class="rating-desc">1 rating</span>
-		<VBtn class="reviews-btn" variant="text">See all reviews</VBtn>
-	</div>
-	<VDivider />
-	<div class="details">
-		<h2 class="section-header details-text">Details</h2>
-		<div class="details-boxes">
-			<div class="detail-box">
-				<p class="detail-header">Version</p>
-				<p>2.1.2</p>
-			</div>
-			<div class="detail-box">
-				<p class="detail-header">Size</p>
-				<p>134KiB</p>
-			</div>
-			<div class="detail-box">
-				<p class="detail-header">Developer</p>
-				<p>Website</p>
-				<p>Email</p>
-			</div>
-			<div class="detail-box">
-				<p class="detail-header">Updated</p>
-				<p>July 26, 2026</p>
-			</div>
-			<div class="detail-box">
-				<p class="detail-header">Languages</p>
-				<p>English</p>
+	<div class="body-wrapper">
+		<div class="gallery">
+			<VCarousel continuous>
+				<VCarouselItem src="/images/test_screenshot.png" />
+				<VCarouselItem src="/images/test_screenshot.png" />
+				<VCarouselItem src="/images/test_screenshot.png" />
+				<VCarouselItem src="/images/test_screenshot.png" />
+			</VCarousel>
+		</div>
+		<div class="overview">
+			<h2 class="section-header overview-text">Overivew</h2>
+		</div>
+		<div class="description">
+			<p class="description-text">
+				A Lightweight Material You Calculator Calculite, a lightweight Material You themed
+				calculator from the creator of InfiniteCopy. Calculate anything by opening Calculite
+				in the sidebar on any tab. Easily calculate expressions by selecting some text and
+				clicking calculate in the context menu. Type and calculate in the address bar and
+				copy the result.
+			</p>
+		</div>
+		<VDivider />
+		<div class="rating">
+			<h2 class="section-header rating-text">
+				5 out of 5
+				<VIcon
+					v-for="(_, i) in Array.from({ length: 5 })"
+					:key="i"
+					icon="mdi-star"
+					size="30px"
+				/>
+			</h2>
+			<span class="rating-desc">1 rating</span>
+			<VBtn class="reviews-btn" variant="text">See all reviews</VBtn>
+		</div>
+		<VDivider />
+		<div class="details">
+			<h2 class="section-header details-text">Details</h2>
+			<div class="details-boxes">
+				<div class="detail-box">
+					<p class="detail-header">Version</p>
+					<p>2.1.2</p>
+				</div>
+				<div class="detail-box">
+					<p class="detail-header">Size</p>
+					<p>134KiB</p>
+				</div>
+				<div class="detail-box">
+					<p class="detail-header">Developer</p>
+					<p>Website</p>
+					<p>Email</p>
+				</div>
+				<div class="detail-box">
+					<p class="detail-header">Updated</p>
+					<p>July 26, 2026</p>
+				</div>
+				<div class="detail-box">
+					<p class="detail-header">Languages</p>
+					<p>English</p>
+				</div>
 			</div>
 		</div>
-	</div>
-	<VDivider />
-	<div class="privacy">
-		<h2 class="section-header privacy-text">Privacy</h2>
-		<p>The developer has disclosed that it will not collect or use your data.</p>
-		<p>This developer declares your data is</p>
-	</div>
-	<VDivider />
-	<div class="support">
-		<h2 class="section-header support-text">Support</h2>
-	</div>
-	<VDivider />
-	<div class="related">
-		<h2 class="section-header related-text">Related</h2>
+		<VDivider />
+		<div class="privacy">
+			<h2 class="section-header privacy-text">Privacy</h2>
+			<p style="margin-bottom: 24px">
+				The developer has disclosed that it will not collect or use your data.
+			</p>
+			<p class="declares-header">This developer declares your data is</p>
+			<ul class="declares-list">
+				<li>Not being sold to third parties</li>
+				<li>
+					Not being used or transferred for purposes that are unrelated to the item's core
+					functionality
+				</li>
+				<li>
+					Not being used or transferred to determine creditworthiness or for lending
+					purposes
+				</li>
+			</ul>
+		</div>
 	</div>
 </template>
 
 <style lang="css" scoped>
+.body-wrapper {
+	max-width: 1072px;
+}
+
 .gallery {
 	width: 100%;
 	margin: 44px auto;
@@ -146,6 +157,22 @@
 	.detail-header {
 		font-size: 1rem;
 		font-weight: 500;
+	}
+}
+
+.privacy {
+	p {
+		margin: 0;
+		font-size: 1rem;
+	}
+
+	.declares-header {
+		font-weight: 500;
+		margin-bottom: 13.28px;
+	}
+
+	.declares-list {
+		margin: 16px 0;
 	}
 }
 </style>

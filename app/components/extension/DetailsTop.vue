@@ -40,6 +40,7 @@
 	display: grid;
 	grid-template-rows: repeat(3, 1fr);
 	max-width: 1072px;
+	width: 100%;
 }
 
 .details-top {
