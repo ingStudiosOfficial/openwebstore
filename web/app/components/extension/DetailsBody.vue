@@ -129,6 +129,7 @@
 
 .reviews-btn {
 	width: fit-content;
+	margin-bottom: 24px;
 }
 
 .details,

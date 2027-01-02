@@ -6,5 +6,9 @@
 	"[typescript]": {
 		"editor.formatOnSave": true,
 		"editor.defaultFormatter": "oxc.oxc-vscode"
+	},
+	"[go]": {
+		"editor.formatOnSave": true,
+		"editor.defaultFormatter": "golang.go"
 	}
 }

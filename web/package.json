@@ -25,6 +25,7 @@
     "vuetify-nuxt-module": "^1.0.0-rc.9"
   },
   "devDependencies": {
+    "@types/node": "^26.6.12",
     "oxfmt": "^0.83.0",
     "sass-embedded": "^1.109.0",
     "vuetify": "^4.4.1"
